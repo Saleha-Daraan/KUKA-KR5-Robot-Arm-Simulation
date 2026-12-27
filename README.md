@@ -40,3 +40,34 @@ Control each robot joint individually using a decentralized control approach.
 ### 5. Motion and Workspace Analysis
 
 Explore robot motion in joint space and Cartesian space to study its configurations, workspace, and range of motion.
+
+## Simulation Results
+
+The simulation results illustrate the response of the six robot joints and the end-effector position and orientation under joint-space and Cartesian-space motion.
+
+### Joint-Space Simulation
+
+| Joint Response | Position and Orientation |
+|---|---|
+| ![Joint Response](./KUKA-KR5-Robot-Arm-Simulation/Documents/Plots/Joints_JointSpace.png) | ![Position and Orientation](./KUKA-KR5-Robot-Arm-Simulation/Documents/Plots/JointSpace_Pos_Orien.png) |
+
+### Cartesian-Space Simulation
+
+| Joint Response | Position and Orientation |
+|---|---|
+| ![Joint Response](./KUKA-KR5-Robot-Arm-Simulation/Documents/Plots/Joints_WorkSpace.png) | ![Position and Orientation](./KUKA-KR5-Robot-Arm-Simulation/Documents/Plots/WorkSpace_Pos_Orien.png) |
+
+### Results Overview
+
+- Joints 2, 3, and 5 exhibit the main motion during the presented simulations.
+- Joints 1, 4, and 6 remain at or near zero.
+- The end-effector position changes primarily along the X and Z axes.
+- The plots illustrate the transient and steady-state responses of the simulated robot.
+
+## Simulation Video
+
+[View Workspace Simulation](./KUKA-KR5-Robot-Arm-Simulation/Documents/Videos/WorkSpace.mp4)
+
+## Project Report
+
+[View Full Project Report (PDF)](./KUKA-KR5-Robot-Arm-Simulation/KR5.pdf)
