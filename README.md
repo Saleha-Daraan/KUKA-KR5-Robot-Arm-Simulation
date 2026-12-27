@@ -71,3 +71,64 @@ The simulation results illustrate the response of the six robot joints and the e
 ## Project Report
 
 [View Full Project Report (PDF)](./KUKA-KR5-Robot-Arm-Simulation/KR5.pdf)
+
+## Installation & Usage
+
+### Prerequisites
+
+- MATLAB
+- Simulink
+- Simscape
+- Simscape Multibody
+- Robotics System Toolbox
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Saleha-Daraan/KUKA-KR5-Robot-Arm-Simulation.git
+```
+
+### 2. Open the Project
+
+Launch MATLAB and set the Current Folder to the inner `KUKA-KR5-Robot-Arm-Simulation` directory containing the MATLAB and Simulink files.
+
+Keep the original folder structure to preserve the robot model and mesh file references.
+
+### 3. MATLAB Live Script
+
+Open the project live script:
+
+```matlab
+open('KR5.mlx')
+```
+
+Review the script and its initialization requirements before execution.
+
+### 4. Joint-Space Simulation
+
+Open the joint-space simulation model:
+
+```matlab
+open_system('JointSpace.slx')
+```
+
+### 5. Cartesian-Space Simulation
+
+Open the workspace simulation model:
+
+```matlab
+open_system('WorkSpace.slx')
+```
+
+### 6. Additional Simulink Models
+
+| File | Description |
+|---|---|
+| `Kinematics.slx` | Robot kinematics model |
+| `Real_Model.slx` | Robot simulation model |
+| `Trial_version.slx` | Trial simulation model |
+| `kr5sixx_r650wp_description.slx` | Robot description model |
+
+Review the model parameters, required workspace variables, and dependencies before running the simulations.
+
+**Note:** This project was developed in 2024. The original MATLAB release and full execution requirements have not been verified. Compatibility may vary across MATLAB versions.
