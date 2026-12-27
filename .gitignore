@@ -1,0 +1,21 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+
+# Simulink cache and generated files
+*.slxc
+slprj/
+*_rtw/
+
+# MATLAB crash reports
+matlab_crash_dump.*
+octave-workspace
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
